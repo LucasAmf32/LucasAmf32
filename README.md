@@ -2,7 +2,9 @@
 
 |⎰⎱_________⎰⎱________⎰⎱________⎰⎱________⎰⎱________⎰⎱__________⎰⎱__________⎰⎱_______⎰⎱|
 
-⎰⎱ Trabalho com TI e estou aprendendo **Python**, **Linux** e um pouco de **Assembly**.   ⎰⎱
+⎰⎱ Trabalho com TI e estou aprendendo **Python**, **Linux** e um pouco de **Assembly**. ⎰⎱
+
+
 ⎰⎱ Uso Linux Mint no dia a dia e gosto de criar ferramentas que resolvem problemas reais. ⎰⎱
 
 ## 🛠️ Projetos
