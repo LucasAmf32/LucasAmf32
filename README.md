@@ -1,16 +1,17 @@
-## Hi there 👋
+<!-- Aqui vai entrar o banner animado (GIF) no topo -->
 
-<!--
-**LucasAmf32/LucasAmf32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou o LucasAmf32 👋
 
-Here are some ideas to get you started:
+💻 Trabalho com TI e estou aprendendo **Python**, **Linux** e um pouco de **Assembly**.
+🐧 Uso Linux Mint no dia a dia e gosto de criar ferramentas que resolvem problemas reais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Projetos
+
+| Projeto | O que faz |
+|---|---|
+| [clipboard-history-linux](https://github.com/LucasAmf32/clipboard-history-linux) | Histórico da área de transferência estilo Windows (Super+V) para Linux Mint |
+| [outagelog-linux](https://github.com/LucasAmf32/outagelog-linux) | Registra as quedas de internet e mostra se a culpa foi sua ou do provedor |
+
+## Estudando agora
+
+Python · Linux · Assembly
