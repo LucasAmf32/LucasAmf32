@@ -1,4 +1,4 @@
-<!-- Aqui vai entrar o banner animado (GIF) no topo -->
+<p align="center"><img src="banner.gif" alt="Olá, eu sou o LucasAmf32" width="100%"></p>
 
 # Olá, eu sou o LucasAmf32 👋
 
